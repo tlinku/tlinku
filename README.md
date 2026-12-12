@@ -1,6 +1,5 @@
 ## Hi!
-I'm Janek, 3rd year computer science student at University of Gdańsk. 
-Im mostly programming in Python and JS, but honestly, I really love C++ and Go😊.
+I'm Janek, master's degree student, and non-functional test automation engineer 
 
 <!--
 **tlinku/tlinku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
